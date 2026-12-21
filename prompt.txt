@@ -1,0 +1,7 @@
+Build a fresh entry for the make.fun bounty "Hourly SOL/USDC Paper Trading
+Challenge (Dec 21)" (u-luna-dev-hourly-sol-usdc-paper-94dfa8ca): a
+deterministic hourly paper-trading bot on the solana-bars-1h replay that
+beats buy-and-hold on net PnL over the forward 72h window, with at least
+8 trades and max drawdown at most 25%. Read the kit RULES.txt first,
+verify the bounty is free and open, write original strategy code, grade it
+locally on the dev window, and commit locally. No upload, no submit.
